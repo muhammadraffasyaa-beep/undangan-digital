@@ -1,0 +1,7 @@
+{
+  "name": "InviteGenius - Digital Invitation Maker",
+  "description": "Create stunning, personalized digital invitations for weddings, birthdays, and events using AI-powered content generation and beautiful modern templates.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
